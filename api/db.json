@@ -1,0 +1,45 @@
+{
+  "reminders": [
+    {
+      "id": "1",
+      "title": "Entregar Actividad 2",
+      "description": "Completar la actividad",
+      "priority": "ALTA",
+      "category": "ESTUDIO",
+      "isCompleted": false,
+      "dueAt": null
+    },
+    {
+      "category": "PERSONAL",
+      "description": "Ir al cotillon y mercado a comprar ingredientes para la torta de coco.",
+      "id": "2",
+      "isCompleted": false,
+      "priority": "ALTA",
+      "title": "Comprar ingredientes para la torta"
+    },
+    {
+      "category": "SALUD",
+      "description": "Medico cardiologo",
+      "id": "503e1ac6-9d9f-4b7b-b56c-145649ecf6f4",
+      "isCompleted": false,
+      "priority": "ALTA",
+      "title": "Sacar turno con el medico"
+    },
+    {
+      "category": "PERSONAL",
+      "description": "primero blancos y luego color.",
+      "id": "4fa3b539-bd32-4a7d-972e-d850fce0303f",
+      "isCompleted": false,
+      "priority": "MEDIA",
+      "title": "Lavar ropa"
+    },
+    {
+      "category": "PERSONAL",
+      "description": "Llevar bolso a reparar.",
+      "id": "86b48755-572d-4069-ae77-45ae33ff60a6",
+      "isCompleted": false,
+      "priority": "ALTA",
+      "title": "Llevar el bolso"
+    }
+  ]
+}
